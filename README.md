@@ -1,2 +1,11 @@
 # mynewprojects
-Any project in Machine Learning or Artificial Intelligence 
+RAG project Medical Assistant: 
+The project is to build various classification models, tune them, and find the best one that will help identify failures so that the generators could be repaired before failing/breaking to reduce the overall maintenance cost.
+The nature of predictions made by the classification model will translate as follows:
+
+- True positives (TP) are failures correctly predicted by the model. These will result in repairing costs.
+- False negatives (FN) are real failures where there is no detection by the model. These will result in replacement costs.
+- False positives (FP) are detections where there is no failure. These will result in inspection costs.
+
+Computer Vision Project:
+Actionable and insights In this project we use CNN model to bulid the first model simple model to predicted our target the first model has overfitting the train data grater than the validation data **Then we build the second model GVV-1(Base) the train data is higher than validation data** **In model3 VGG-16 (Base +FFNN) it is best model all train data and validation data work very well and loss function decrease and unseen data preducted very well and recall and accuracy as same scores or very close** In last model the model4 VGG-16 (Base FFNN +Data Augmentation) in this model we augmented imege used some parameters To filps, width, rotation, zooming not use to test the data Actionable and insights** **In this project we use CNN model to bulid the first model simple model to predicted our target the first model has overfitting the train data grater than the validation data** **Then we build the second model GVV-1(Base) the train data is higher than validation data** **In model3 VGG-16 (Base +FFNN) it is best model all train data and validation data work very well and loss function decrease and unseen data preducted very well and recall and accuracy as same scores or very close** **In last model the model4 VGG-16 (Base FFNN +Data Augmentation) in this model we augmented imege used some parameters To filps, width, rotation, zooming not use to test the data** With Helmet:** Workers wearing safety helmets. - **Without Helmet:** Workers not wearing safety helmets. I rocommended this model for company to use and deployment to help company keep thier workers safe** **From the images we see that the workers work in dangerous areas**
